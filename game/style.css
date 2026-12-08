@@ -1,0 +1,58 @@
+/* NOCK & LAMP page shell: bone paper, black ink, signal red.
+   Flat colours only — no gradients, matching the table. */
+
+:root {
+  --bone: #efe7d8;
+  --ink: #12100e;
+  --red: #e33a18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bone);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.stage-wrap {
+  width: min(1280px, 100%);
+}
+
+canvas#stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--bone);
+  border: 4px solid var(--ink);
+  box-shadow: 10px 10px 0 var(--ink);
+  touch-action: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hint {
+  margin: 16px 2px 0;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+kbd {
+  display: inline-block;
+  padding: 1px 7px;
+  border: 2px solid var(--ink);
+  border-bottom-width: 4px;
+  background: var(--bone);
+  font-family: inherit;
+  font-weight: 900;
+}
